@@ -1,0 +1,7 @@
+{
+  "name": "vonage-cloud-callback",
+  "type": "module",
+  "dependencies": {
+    "@vonage/server-sdk": "^3.0.0"
+  }
+}
